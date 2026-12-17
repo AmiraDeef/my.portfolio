@@ -4,6 +4,18 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
 <title>Amira Hamada Deef — Backend Developer</title>
+<meta name="description" content="Backend and full-stack developer in Cairo, Egypt. Computer Science graduate (Mansoura University, 2024) and AWS Certified Developer Associate, building REST APIs and full-stack web apps with Node.js, Express, Laravel, React, MySQL and MongoDB.">
+<link rel="canonical" href="https://amiradevportfolio9.vercel.app/">
+<meta name="theme-color" content="#04060E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Amira Hamada Deef">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://amiradevportfolio9.vercel.app/">
+<meta property="og:title" content="Amira Hamada Deef — Backend Developer">
+<meta property="og:description" content="Backend and full-stack developer in Cairo, Egypt. Computer Science graduate (Mansoura University, 2024) and AWS Certified Developer Associate, building REST APIs and full-stack web apps with Node.js, Express, Laravel, React, MySQL and MongoDB.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Amira Hamada Deef — Backend Developer">
+<meta name="twitter:description" content="Backend and full-stack developer in Cairo, Egypt. Computer Science graduate (Mansoura University, 2024) and AWS Certified Developer Associate, building REST APIs and full-stack web apps with Node.js, Express, Laravel, React, MySQL and MongoDB.">
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet"/>
 <style>
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
@@ -42,12 +54,6 @@ a{text-decoration:none;color:inherit}
 
 #space-canvas{position:fixed;inset:0;z-index:0;pointer-events:none;width:100%;height:100%}
 
-.neb{position:fixed;border-radius:50%;filter:blur(160px);pointer-events:none;z-index:0;animation:nbP 16s ease-in-out infinite}
-.neb1{width:1000px;height:1000px;background:radial-gradient(circle,rgba(79,142,247,.10) 0%,transparent 65%);top:-350px;right:-250px;animation-delay:0s}
-.neb2{width:800px;height:800px;background:radial-gradient(circle,rgba(16,185,129,.09) 0%,transparent 65%);bottom:-200px;left:-250px;animation-delay:7s}
-.neb3{width:600px;height:600px;background:radial-gradient(circle,rgba(79,142,247,.06) 0%,transparent 65%);top:45%;right:2%;animation-delay:12s}
-.neb4{width:500px;height:500px;background:radial-gradient(circle,rgba(16,185,129,.06) 0%,transparent 65%);top:70%;left:10%;animation-delay:4s}
-@keyframes nbP{0%,100%{opacity:.45;transform:scale(1)}50%{opacity:.9;transform:scale(1.08)}}
 
 /* NAV */
 nav{position:fixed;top:0;left:0;right:0;z-index:200;height:68px;display:flex;align-items:center;justify-content:space-between;padding:0 6%;background:rgba(4,6,14,.78);backdrop-filter:blur(28px);border-bottom:1px solid rgba(79,142,247,.1)}
@@ -274,21 +280,42 @@ footer{position:relative;z-index:1;padding:2.8rem 6%;border-top:1px solid var(--
 @keyframes up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
 @keyframes slideUp{from{transform:translateY(110%)}to{transform:translateY(0)}}
 
+/* PROJECTS: compact row */
+.proj-links{display:flex;flex-wrap:wrap;gap:.7rem}
+.proj-more{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:.5rem}
+.proj-mini{padding:1.4rem 1.4rem 1.3rem;border-radius:10px;background:var(--card);border:1px solid var(--bord);display:flex;flex-direction:column;gap:.65rem;transition:all .25s}
+.proj-mini:hover{background:rgba(79,142,247,.04);border-color:rgba(79,142,247,.22)}
+.proj-mini-t{font-size:1.02rem;font-weight:700;color:var(--white);line-height:1.4}
+.proj-mini p{font-size:.88rem;color:var(--text);line-height:1.7}
+.proj-mini .proj-chips{margin:0;gap:.35rem}
+.proj-mini .chip{font-size:.64rem;padding:.2rem .55rem}
+.proj-mini .proj-gh{font-size:.7rem;padding:.5rem 1rem;margin-top:auto}
+/* MOBILE MENU */
+.nav-toggle{display:none;flex-direction:column;justify-content:center;align-items:center;gap:4px;width:calc(.88rem*1.95 + 1.1rem);height:calc(.88rem*1.95 + 1.1rem);margin-left:.6rem;padding:0;border-radius:6px;border:1px solid rgba(255,255,255,.13);background:transparent;cursor:pointer}
+.nav-toggle span{display:block;width:18px;height:2px;border-radius:2px;background:var(--text);transition:transform .2s,opacity .2s}
+.nav-toggle:focus-visible{outline:2px solid var(--blu2);outline-offset:2px}
+nav.open .nav-toggle span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+nav.open .nav-toggle span:nth-child(2){opacity:0}
+nav.open .nav-toggle span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
 @media(max-width:1100px){.about-grid,.contact-grid{grid-template-columns:1fr;gap:4rem}}
-@media(max-width:820px){.sk-grid,.svc-grid,.certs-grid,.vol-grid,.edu-grid{grid-template-columns:1fr 1fr}.proj-details{grid-template-columns:1fr}.nav-links{display:none}section{padding:7rem 5%}.sp-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:820px){.sk-grid,.svc-grid,.certs-grid,.vol-grid,.edu-grid{grid-template-columns:1fr 1fr}.proj-details{grid-template-columns:1fr}.proj-more{grid-template-columns:1fr}.nav-toggle{display:flex}.proj-card{padding:1.6rem 1.3rem}.proj-header{flex-direction:column;gap:.6rem}.nav-cta{margin-left:auto}
+.nav-links{display:none;position:fixed;top:68px;left:0;right:0;flex-direction:column;gap:0;padding:.6rem 6% 1.2rem;background:#04060E;backdrop-filter:blur(28px);border-bottom:1px solid rgba(79,142,247,.14);max-height:calc(100vh - 68px);overflow-y:auto;transition:opacity .18s ease,transform .18s ease}
+nav.open .nav-links{display:flex;opacity:1;transform:none}
+@starting-style{nav.open .nav-links{opacity:0;transform:translateY(-6px)}}
+.nav-links a{display:block;padding:.9rem 0;border-bottom:1px solid rgba(255,255,255,.07);font-size:1.05rem;color:var(--text)}
+section{padding:7rem 5%}.sp-grid{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){.nav-links,.nav-toggle span{transition:none}}
 @media(max-width:520px){.sk-grid,.svc-grid,.certs-grid,.vol-grid,.edu-grid,.sp-grid{grid-template-columns:1fr}footer{flex-direction:column;gap:.8rem;text-align:center}}
 </style>
 </head>
 <body>
 
 <canvas id="space-canvas"></canvas>
-<div class="neb neb1"></div><div class="neb neb2"></div>
-<div class="neb neb3"></div><div class="neb neb4"></div>
 
 <!-- NAV -->
 <nav>
   <div class="nav-logo">amira<em>.</em>dev</div>
-  <ul class="nav-links">
+  <ul class="nav-links" id="nav-links">
     <li><a href="#about">About</a></li>
     <li><a href="#education">Education</a></li>
     <li><a href="#skills">Skills</a></li>
@@ -299,6 +326,7 @@ footer{position:relative;z-index:1;padding:2.8rem 6%;border-top:1px solid var(--
     <li><a href="#contact">Contact</a></li>
   </ul>
   <a href="mailto:amiradeef4@gmail.com" class="nav-cta">Hire Me</a>
+  <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
 </nav>
 
 <!-- HERO -->
@@ -314,6 +342,7 @@ footer{position:relative;z-index:1;padding:2.8rem 6%;border-top:1px solid var(--
     <div class="hero-btns">
       <a href="#projects" class="btn-glow">View My Work →</a>
       <a href="#contact" class="btn-line">Get In Touch</a>
+      <a href="https://drive.google.com/uc?export=download&id=1Uw5JkTCg1gfi8vQQVC3SGNyVWInHH6YC" target="_blank" rel="noopener" class="btn-line">Download CV</a>
     </div>
   </div>
   <div class="scroll-cue">scroll</div>
@@ -475,72 +504,75 @@ footer{position:relative;z-index:1;padding:2.8rem 6%;border-top:1px solid var(--
       <div class="proj-header">
         <div class="proj-n">01</div>
         <div style="flex:1">
-          <div class="proj-title">HAPI — Agricultural Platform <span class="proj-badge">· Major Project</span></div>
-          <p class="proj-desc">A comprehensive backend system for Egypt's agricultural sector, providing farmers and agronomists with real-time insights, crop health monitoring, and data-driven recommendations powered by IoT sensors and AI.</p>
+          <div class="proj-title">HAPI — Agricultural API Backend <span class="proj-badge">· Backend API · Laravel</span></div>
+          <p class="proj-desc">The API backend of an AI and IoT powered agricultural platform for Egypt. It covers crop disease detection, land and crop history, and recommendations for farmers. Only the backend API lives in this repository; the AI models, the IoT devices and the frontend apps are separate.</p>
         </div>
-        <a href="https://github.com/AmiraDeef/HAPI" target="_blank" class="proj-gh">GitHub ↗</a>
       </div>
       <div class="proj-details">
-        <div class="pd-box"><div class="pd-label">Problem</div><div class="pd-val">Egyptian farmers lacked a centralized digital system to track crop diseases, land history, and receive AI-backed recommendations in real time.</div></div>
-        <div class="pd-box"><div class="pd-label">Solution</div><div class="pd-val">Built a RESTful Laravel API that aggregates IoT sensor data, integrates AI crop disease detection, and delivers personalized farm recommendations.</div></div>
-        <div class="pd-box"><div class="pd-label">Tools Used</div><div class="pd-val">Laravel, PHP, MySQL, RESTful APIs, IoT data integration, AI components, Postman</div></div>
-        <div class="pd-box"><div class="pd-label">Outcome</div><div class="pd-val">A scalable, modular backend serving multiple consumer roles with secure endpoints, full API documentation, and real-time data pipelines.</div></div>
+        <div class="pd-box"><div class="pd-label">Problem</div><div class="pd-val">Egyptian farmers had no single digital system to track crop disease and land history, or to get recommendations in real time.</div></div>
+        <div class="pd-box"><div class="pd-label">Solution</div><div class="pd-val">A Laravel 10 RESTful API with Laravel Sanctum token authentication, endpoints for AI crop-disease detection, IoT data ingestion and real-time monitoring, land and crop history, and generated farming recommendations.</div></div>
+        <div class="pd-box"><div class="pd-label">Tools Used</div><div class="pd-val">Laravel 10, PHP, MySQL, Laravel Sanctum, REST API, IoT integration, AI integration</div></div>
+        <div class="pd-box"><div class="pd-label">Outcome</div><div class="pd-val">A modular, documented API serving mobile and web clients, with authenticated endpoints for detection, monitoring and history.</div></div>
       </div>
-      <div class="proj-chips"><span class="chip">Laravel</span><span class="chip">PHP</span><span class="chip">REST API</span><span class="chip">IoT</span><span class="chip">AI Integration</span><span class="chip">MySQL</span></div>
+      <div class="proj-chips"><span class="chip">Laravel</span><span class="chip">PHP</span><span class="chip">MySQL</span><span class="chip">Sanctum</span><span class="chip">REST API</span><span class="chip">IoT</span><span class="chip">AI</span></div>
+      <div class="proj-links"><a href="https://github.com/AmiraDeef/HAPI" target="_blank" rel="noopener" class="proj-gh">Repository ↗</a></div>
     </div>
 
     <div class="proj-card">
       <div class="proj-header">
         <div class="proj-n">02</div>
         <div style="flex:1">
-          <div class="proj-title">Fashion Store — E-Commerce Platform</div>
-          <p class="proj-desc">A fully functional e-commerce web application for an online fashion store, covering product browsing, cart management, and order processing with a clean backend and user-friendly flow.</p>
+          <div class="proj-title">Addadak (عدادك) — Smart Utility Platform <span class="proj-badge">· Graduation Project · Payments</span></div>
+          <p class="proj-desc">A microservices platform for monitoring, forecasting and paying for smart-meter utilities, electricity, gas and water, in one place. Built by a four-person team; I owned the payment side.</p>
         </div>
-        <a href="https://github.com/AmiraDeef/fashion-store" target="_blank" class="proj-gh">GitHub ↗</a>
       </div>
       <div class="proj-details">
-        <div class="pd-box"><div class="pd-label">Problem</div><div class="pd-val">Fashion retailers needed a streamlined online storefront with intuitive product browsing, cart flow, and order management for end customers.</div></div>
-        <div class="pd-box"><div class="pd-label">Solution</div><div class="pd-val">Built a complete e-commerce platform with product catalog, cart system, user authentication, and order tracking backed by a clean backend API.</div></div>
-        <div class="pd-box"><div class="pd-label">Tools Used</div><div class="pd-val">PHP, Laravel, MySQL, MVC architecture, Eloquent ORM, Blade / frontend integration</div></div>
-        <div class="pd-box"><div class="pd-label">Outcome</div><div class="pd-val">A deployable e-commerce app with role-based access, product management, and a smooth customer purchase flow.</div></div>
+        <div class="pd-box"><div class="pd-label">Problem</div><div class="pd-val">Usage and bills arrive as estimates from three separate providers, with no single place to see consumption, tariff tiers, or pay.</div></div>
+        <div class="pd-box"><div class="pd-label">Solution</div><div class="pd-val">I built the wallet and billing service (BE/walletServer in the repository): the wallet, invoicing and Stripe payments, with webhooks and server-side verification for PCI-DSS compliance across three meter types (smart card, bill, smart meter). I also worked on the Python AI forecasting microservices that predict consumption and the next bill.</div></div>
+        <div class="pd-box"><div class="pd-label">Tools Used</div><div class="pd-val">Node.js, Express, React, MongoDB, Redis, BullMQ, Stripe with webhooks and server-side verification, Python microservices, Docker</div></div>
+        <div class="pd-box"><div class="pd-label">Outcome</div><div class="pd-val">One-click bill settlement and a wallet inside a distributed microservices system with a shared MongoDB, a data collector and event-driven alerts.</div></div>
       </div>
-      <div class="proj-chips"><span class="chip">Laravel</span><span class="chip">PHP</span><span class="chip">MySQL</span><span class="chip">E-Commerce</span><span class="chip">MVC</span></div>
+      <div class="proj-chips"><span class="chip">MERN</span><span class="chip">Stripe</span><span class="chip">Webhooks</span><span class="chip">Python microservices</span><span class="chip">MongoDB</span><span class="chip">Redis</span><span class="chip">Docker</span></div>
+      <div class="proj-links"><a href="https://github.com/AmiraDeef/Addadak" target="_blank" rel="noopener" class="proj-gh">Repository ↗</a><a href="https://addadak.vercel.app/" target="_blank" rel="noopener" class="proj-gh">Live demo ↗</a></div>
     </div>
 
     <div class="proj-card">
       <div class="proj-header">
         <div class="proj-n">03</div>
         <div style="flex:1">
-          <div class="proj-title">Online Library Management System</div>
-          <p class="proj-desc">A full-featured bookstore web application with dual-role system supporting both administrators and students, built entirely with Laravel.</p>
+          <div class="proj-title">EGIRISES — Travel Planning App <span class="proj-badge">· Full Stack · React</span></div>
+          <p class="proj-desc">A travel and tourism web app for planning a trip in Egypt: multi-day trip planning wizards, automated itinerary PDF export, emergency SOS tracking, visa and transport information, and offline support.</p>
         </div>
-        <a href="https://github.com/AmiraDeef/Online-Library-Management-System" target="_blank" class="proj-gh">GitHub ↗</a>
       </div>
       <div class="proj-details">
-        <div class="pd-box"><div class="pd-label">Problem</div><div class="pd-val">Manual book inventory and purchase processes were inefficient — no unified platform for managing stock, users, and transactions.</div></div>
-        <div class="pd-box"><div class="pd-label">Solution</div><div class="pd-val">Dual-role system (Admin &amp; Student) with full inventory management, user authentication, and a complete purchase flow using Laravel MVC.</div></div>
-        <div class="pd-box"><div class="pd-label">Tools Used</div><div class="pd-val">Laravel, PHP, MySQL, Blade templates, Eloquent ORM, RBAC middleware</div></div>
-        <div class="pd-box"><div class="pd-label">Outcome</div><div class="pd-val">A complete, role-protected web app with admin dashboard, student browsing/purchase flow, and clean MVC structure ready for deployment.</div></div>
+        <div class="pd-box"><div class="pd-label">Problem</div><div class="pd-val">Planning an Egypt trip means scattered sources, with no single place for itineraries, local places, emergency information and visa rules.</div></div>
+        <div class="pd-box"><div class="pd-label">Solution</div><div class="pd-val">A React 18 front end on a Node.js and Express API with MongoDB: multi-day itinerary wizards, itinerary PDF export, SOS tracking, and e-visa and transport integrations. I also fixed iOS Safari and Android viewport clipping using dynamic height and safe-area padding.</div></div>
+        <div class="pd-box"><div class="pd-label">Tools Used</div><div class="pd-val">React 18, Vite, Tailwind CSS, Node.js, Express, MongoDB</div></div>
+        <div class="pd-box"><div class="pd-label">Outcome</div><div class="pd-val">A deployed, usable travel app, live at egirises.vercel.app (the site itself is titled "EGI RISE").</div></div>
       </div>
-      <div class="proj-chips"><span class="chip">Laravel</span><span class="chip">PHP</span><span class="chip">MySQL</span><span class="chip">RBAC</span><span class="chip">MVC</span><span class="chip">Eloquent</span></div>
+      <div class="proj-chips"><span class="chip">React 18</span><span class="chip">Vite</span><span class="chip">Tailwind</span><span class="chip">Node.js</span><span class="chip">Express</span><span class="chip">MongoDB</span></div>
+      <div class="proj-links"><a href="https://egirises.vercel.app/" target="_blank" rel="noopener" class="proj-gh">Live app ↗</a></div>
     </div>
 
-    <div class="proj-card">
-      <div class="proj-header">
-        <div class="proj-n">04</div>
-        <div style="flex:1">
-          <div class="proj-title">Gym Management System</div>
-          <p class="proj-desc">A gym management system built in native PHP, demonstrating mastery of OOP fundamentals and software design patterns without relying on a framework.</p>
-        </div>
-        <a href="https://github.com/AmiraDeef/GymSystem" target="_blank" class="proj-gh">GitHub ↗</a>
+    <div class="proj-more rev">
+      <div class="proj-mini">
+        <div class="proj-mini-t">Fashion Store</div>
+        <p>A React and Vite storefront.</p>
+        <div class="proj-chips"><span class="chip">React</span><span class="chip">Vite</span></div>
+        <a href="https://github.com/AmiraDeef/fashion-store" target="_blank" rel="noopener" class="proj-gh">GitHub ↗</a>
       </div>
-      <div class="proj-details">
-        <div class="pd-box"><div class="pd-label">Problem</div><div class="pd-val">Gym operations — member registration, subscription tracking, session management — were handled manually without a structured digital solution.</div></div>
-        <div class="pd-box"><div class="pd-label">Solution</div><div class="pd-val">Applied Singleton and Factory design patterns in native PHP to build a clean, maintainable architecture for gym data and operations management.</div></div>
-        <div class="pd-box"><div class="pd-label">Tools Used</div><div class="pd-val">PHP (native), OOP principles, Singleton pattern, Factory pattern, MySQL</div></div>
-        <div class="pd-box"><div class="pd-label">Outcome</div><div class="pd-val">A well-structured, pattern-based system that proves deep understanding of OOP and software architecture independent of any framework.</div></div>
+      <div class="proj-mini">
+        <div class="proj-mini-t">Online Library Management System</div>
+        <p>Laravel and MySQL with a dual admin and student role system.</p>
+        <div class="proj-chips"><span class="chip">Laravel</span><span class="chip">MySQL</span></div>
+        <a href="https://github.com/AmiraDeef/Online-Library-Management-System" target="_blank" rel="noopener" class="proj-gh">GitHub ↗</a>
       </div>
-      <div class="proj-chips"><span class="chip">PHP</span><span class="chip">OOP</span><span class="chip">Singleton</span><span class="chip">Factory Pattern</span><span class="chip">MySQL</span></div>
+      <div class="proj-mini">
+        <div class="proj-mini-t">Gym Management System</div>
+        <p>Native PHP with OOP, Singleton and Factory patterns on MySQL.</p>
+        <div class="proj-chips"><span class="chip">PHP</span><span class="chip">OOP</span><span class="chip">MySQL</span></div>
+        <a href="https://github.com/AmiraDeef/GymSystem" target="_blank" rel="noopener" class="proj-gh">GitHub ↗</a>
+      </div>
     </div>
 
   </div>
@@ -598,6 +630,7 @@ footer{position:relative;z-index:1;padding:2.8rem 6%;border-top:1px solid var(--
       <div class="ci-row"><span class="ci-l">Phone</span><span class="ci-v"><a href="tel:+201064786924">+20 106 478 6924</a></span></div>
       <div class="ci-row"><span class="ci-l">GitHub</span><span class="ci-v"><a href="https://github.com/AmiraDeef" target="_blank">github.com/AmiraDeef</a></span></div>
       <div class="ci-row"><span class="ci-l">LinkedIn</span><span class="ci-v"><a href="https://www.linkedin.com/in/amira-deef-97aapp/" target="_blank">linkedin.com/in/amira-deef</a></span></div>
+      <div class="ci-row"><span class="ci-l">CV</span><span class="ci-v"><a href="https://drive.google.com/uc?export=download&id=1Uw5JkTCg1gfi8vQQVC3SGNyVWInHH6YC" target="_blank" rel="noopener">Download CV</a></span></div>
       <div class="ci-row"><span class="ci-l">Location</span><span class="ci-v">Cairo, Egypt — Available Globally</span></div>
     </div>
   </div>
@@ -621,39 +654,184 @@ footer{position:relative;z-index:1;padding:2.8rem 6%;border-top:1px solid var(--
 ═══════════════════════════════════ */
 const canvas = document.getElementById('space-canvas');
 const ctx    = canvas.getContext('2d');
-let W, H;
+let W = 0, H = 0, DPR = 1;
+let starH = 0;                       // height the star field was built for
+const motionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+let still = motionQuery.matches;
+const rand  = (a,b) => a + Math.random()*(b-a);
+const gauss = () => (Math.random()+Math.random()+Math.random()-1.5) / 1.5;
 
+/* ── Aurora: drawn small, then scaled up, which softens it for free ── */
+const AURORA_MAX = 0.30;             // no aurora pixel can exceed this opacity
+const AU_SCALE = 6;
+const au = document.createElement('canvas');
+const actx = au.getContext('2d');
+
+/* cursor light: state is eased in render(); only the aurora layer reads it */
+const GLOW_MAX = 0.6;                // the cursor light's own alpha budget (the curtains keep AURORA_MAX)
+const pointer = { tx:.5, ty:.35, x:.5, y:.35, vis:0, energy:0, last:0, seen:false, inside:true, init:false };
+const trail = [];                    // at most 10 {x,y,t}, t in clock seconds
+let pointerOn = false, trailAt = 0, AUH = 1;
+function onPointer(e) { pointer.tx = e.clientX/innerWidth; pointer.ty = e.clientY/innerHeight; pointer.last = performance.now(); pointer.seen = true; pointer.inside = true; }
+function onLeave() { pointer.inside = false; }
+function attachPointer() {
+  if (pointerOn || still || !matchMedia('(hover:hover) and (pointer:fine)').matches) return;
+  window.addEventListener('pointermove', onPointer, {passive:true});
+  document.documentElement.addEventListener('pointerleave', onLeave);
+  pointerOn = true;
+}
+
+/* one vertical light column: soft above, brightest near the hem, feathered below */
+function column(top, low) {
+  const c = document.createElement('canvas'); c.width = 1; c.height = 256;
+  const g = c.getContext('2d'), v = g.createLinearGradient(0,0,0,256);
+  v.addColorStop(0,   low+'CC'); v.addColorStop(.45, low+'DD');
+  v.addColorStop(.74, top+'FF'); v.addColorStop(.84, top+'80'); v.addColorStop(1, top+'00');
+  g.fillStyle = v; g.fillRect(0,0,1,256);
+  return c;
+}
+/* hem = bottom edge (share of viewport height), pass = seconds to cross once */
+const CURTAINS = [
+  { img:column('#34D399','#10B981'), hem:.43, half:.42, pass:61, start:.20, ph:0.0, k:7.1,  cap:1    },
+  { img:column('#F87171','#EF4444'), hem:.34, half:.36, pass:47, start:.74, ph:2.2, k:9.3,  cap:.55  },
+  { img:column('#7EB3FF','#4F8EF7'), hem:.38, half:.40, pass:83, start:.48, ph:4.1, k:6.2,  cap:1    },
+  { img:column('#FB7185','#F87171'), hem:.47, half:.30, pass:73, start:.06, ph:1.3, k:11.4, cap:.55  },
+  { img:column('#34D399','#4F8EF7'), hem:.30, half:.32, pass:89, start:.92, ph:5.0, k:8.4,  cap:1    },
+];
+
+function paintAurora(t) {
+  const w = au.width, h = AUH, vh = h/0.64, pa = still ? 0 : pointer.vis*(.6 + .4*pointer.energy);
+  actx.globalCompositeOperation = 'source-over';
+  actx.clearRect(0,0,w,au.height);
+  for (const c of CURTAINS) {
+    let centre = ((c.start + t/c.pass) % 1) * 2 - .5;       // enters and leaves off screen
+    const dx = pointer.x - centre, e = Math.max(0, 1 - Math.abs(dx)/.4);
+    const near = pa ? e*e*(3-2*e) : 0;                       // smoothstep: nearest curtain is pulled most
+    centre += Math.max(-.16, Math.min(.16, dx)) * near * pa; // up to 0.16 of the width, toward the cursor
+    const breathe = (.78 + .22*Math.sin(t*(.19 + c.pass*.001) + c.ph)) * (1 + .6*near*pa);
+    const steep = 1 + .5*near*pa, kk = c.k*(1 + .3*near*pa);
+    for (let x=0; x<w; x++) {
+      const u = x/w, d = Math.abs(u-centre)/c.half;
+      if (d >= 1) continue;
+      const edge = Math.sqrt(.5 + .5*Math.cos(Math.PI*d));
+      const wave = steep*(.070*Math.sin(u*kk + t*.13 + c.ph)
+                 + .038*Math.sin(u*kk*2.3 - t*.09 + c.ph*2)
+                 + .018*Math.sin(u*kk*5.1 + t*.21));
+      const ray = .86 + .10*Math.sin(u*47 + t*.31 + c.ph*3) * Math.sin(u*19 - t*.17 + c.ph)
+                      + .06*Math.sin(u*89 - t*.23);
+      const lx = (u - pointer.x)/.16, bend = pa ? Math.exp(-lx*lx)*near*pa*.3 : 0;
+      let hem = c.hem + wave;
+      hem += (Math.min(.9, Math.max(.05, pointer.y)) - hem) * bend;   // the hem dips toward the cursor
+      actx.globalAlpha = Math.min(1, edge * ray * breathe) * c.cap;
+      actx.drawImage(c.img, x, 0, 1, hem*vh*1.19);
+    }
+  }
+  /* fade out completely by about 60% of the viewport */
+  actx.globalAlpha = 1;
+  actx.globalCompositeOperation = 'destination-in';
+  const f = actx.createLinearGradient(0,0,0,h);
+  f.addColorStop(0,'rgba(0,0,0,1)'); f.addColorStop(.36,'rgba(0,0,0,.85)');
+  f.addColorStop(.66,'rgba(0,0,0,.45)'); f.addColorStop(.94,'rgba(0,0,0,0)');
+  actx.fillStyle = f; actx.fillRect(0,0,w,h);
+  /* cursor light: its own region below the curtains in the same small canvas, so it is not cut by the curtain fade */
+  actx.globalCompositeOperation = 'source-over'; actx.globalAlpha = 1;   // the fade above leaves destination-in set
+  const gv = still ? .4 : pointer.vis*(.4 + .6*pointer.energy);
+  if (gv > .01 || trail.length) {
+    const gy = AUH, gh = au.height - AUH, R = .16*Math.min(innerWidth, innerHeight)/AU_SCALE;
+    const blob = (cx, cy, rr, rgb, a) => {
+      const g = actx.createRadialGradient(cx,cy,0,cx,cy,rr);
+      g.addColorStop(0,`rgba(${rgb},${a})`); g.addColorStop(.5,`rgba(${rgb},${a*.4})`); g.addColorStop(1,`rgba(${rgb},0)`);
+      actx.fillStyle = g; actx.fillRect(cx-rr, cy-rr, rr*2, rr*2);
+    };
+    const glow = (nx, ny, rr, a) => { const x = nx*w, y = gy + ny*gh;
+      blob(x-.25*rr, y, rr, '52,211,153', .62*a);         // #34D399 green fringe, one side
+      blob(x, y, rr*.72, '126,179,255', .95*a);           // #7EB3FF core
+      blob(x+.35*rr, y, rr*.7, '251,113,133', .12*a); };  // #FB7185 pink-red hint, on top, opposite the green
+    actx.save(); actx.beginPath(); actx.rect(0, gy, w, gh); actx.clip();
+    for (const p of trail) {                               // older points: smaller and dimmer
+      const age = Math.min(1, (t - p.t)/.7);
+      glow(p.x, p.y, R*(.5 - .2*age), .4*(1-age)*pointer.vis);
+    }
+    if (gv > .01) glow(pointer.x, pointer.y, R, gv);
+    actx.restore();
+  }
+}
+
+/* drifts at 10% of scroll speed at first, then settles so it never leaves the top */
+const auroraOffset = () => { const max = H*.1; return max*(1-Math.exp(-window.scrollY*.1/max)); };
+
+function drawAurora() {
+  const dy = -auroraOffset(), cw = au.width;
+  ctx.globalAlpha = AURORA_MAX;
+  ctx.drawImage(au, 0, 0, cw, AUH, 0, dy, W, H*.64);
+  /* cursor light: additive, own alpha budget, the whole viewport height, drawn right over the aurora */
+  ctx.globalCompositeOperation = 'lighter'; ctx.globalAlpha = GLOW_MAX;
+  ctx.drawImage(au, 0, AUH, cw, au.height - AUH, 0, 0, W, H);
+  ctx.globalCompositeOperation = 'source-over'; ctx.globalAlpha = 1;
+  /* quieten the sky behind the hero name */
+  if (nameBox) {
+    const cx = (nameBox.l+nameBox.r)/2, cy = (nameBox.t+nameBox.b)/2 - window.scrollY;
+    const rx = (nameBox.r-nameBox.l)*.7, ry = (nameBox.b-nameBox.t)*.95;
+    if (cy+ry > 0) {
+      ctx.save(); ctx.translate(cx,cy); ctx.scale(rx,ry);
+      ctx.globalCompositeOperation = 'destination-out';
+      const g = ctx.createRadialGradient(0,0,0,0,0,1);
+      g.addColorStop(0,'rgba(0,0,0,.55)'); g.addColorStop(1,'rgba(0,0,0,0)');
+      ctx.fillStyle = g; ctx.fillRect(-1,-1,2,2); ctx.restore();
+    }
+  }
+}
+
+/* ── Where the page content is, so labels only show in empty sky ── */
+let boxes = [], nameBox = null;
+function measure() {
+  const y = window.scrollY, box = el => { const r = el.getBoundingClientRect();
+    return { l:r.left, r:r.right, t:r.top+y, b:r.bottom+y }; };
+  boxes = [...document.querySelectorAll('section *, footer *')]
+    .filter(el => /(card|item|grid|btn)/.test(el.getAttribute('class')||'') ||
+                  [...el.childNodes].some(n => n.nodeType===3 && n.textContent.trim()))
+    .map(box).filter(b => b.r > b.l && b.b > b.t);
+  const n = document.querySelector('.hero-name');
+  nameBox = n ? box(n) : null;
+}
+const covered = (l,t,r,b) => { const y = window.scrollY;
+  return boxes.some(o => l < o.r+8 && r > o.l-8 && t+y < o.b+8 && b+y > o.t-8); };
+
+/* ── Stars: loose clusters over a thinner scattered field ── */
 let stars = [];
+function makeStar(x, y, par) {
+  const k = Math.random();
+  return { x, y, par,
+    r: k<.64 ? rand(.15,1.05) : k<.92 ? rand(.7,1.8) : rand(1.5,2.7),
+    base: rand(.12,.67), phase: rand(0,Math.PI*2), spd: rand(.003,.012),
+    hue: Math.random()<.13?'b':Math.random()<.08?'g':'w' };
+}
 function initStars() {
-  stars = Array.from({length:540}, () => ({
-    x:    Math.random(),
-    y:    Math.random() * 4,   // spread across 4x viewport heights
-    r:    Math.random()<.6 ? Math.random()*.9+.15
-        : Math.random()<.88? Math.random()*1.4+.7
-        :                    Math.random()*2.2+1.5,
-    base: Math.random()*.55+.12,
-    phase:Math.random()*Math.PI*2,
-    spd:  Math.random()*.009+.003,
-    par:  Math.random()*.35+.15,   // parallax factor
-    hue:  Math.random()<.13?'b':Math.random()<.08?'g':'w'
-  }));
+  starH = H;
+  stars = [];
+  for (let i=0; i<200; i++) stars.push(makeStar(Math.random(), Math.random()*4, rand(.15,.5)));
+  for (let c=0; c<20; c++) {          // 20 clusters of 17
+    const cx = Math.random(), cy = (c + Math.random())/5, par = rand(.17,.45);
+    const spread = rand(45,130);
+    for (let i=0; i<17; i++)
+      stars.push(makeStar(cx + gauss()*spread/W, cy + gauss()*spread/(H*4), par + rand(-.01,.01)));
+  }
 }
 
 function drawStars(t) {
   stars.forEach(s => {
-    s.phase += s.spd;
-    const o  = s.base*(.4+.6*Math.sin(s.phase));
-    const screenY = s.y*H*4 - window.scrollY*s.par;
+    const o = still ? s.base*.75 : Math.max(0, s.base*(.4+.6*Math.sin(s.phase)));
+    const screenY = s.y*starH*4 - window.scrollY*s.par;
     if (screenY < -4 || screenY > H+4) return;
-    const sx = s.x*W;
     ctx.beginPath();
-    ctx.arc(sx, screenY, s.r, 0, Math.PI*2);
+    ctx.arc(s.x*W, screenY, s.r, 0, Math.PI*2);
     ctx.fillStyle = s.hue==='b'?`rgba(147,197,253,${o})`
                   : s.hue==='g'?`rgba(110,231,183,${o})`
                   :              `rgba(210,218,240,${o})`;
     ctx.fill();
   });
 }
+const twinkleStars = k => stars.forEach(s => { s.phase += s.spd*k; });
 
 const CONS = [
   { name:'Orion',      col:'rgba(147,197,253,', par:.08,
@@ -682,27 +860,83 @@ const CONS = [
     ed:[[1,0],[0,2],[1,3],[2,4],[3,5],[4,5]] },
 ];
 
-function drawConstellations(t) {
+/* faint companions around each constellation: offsets are in pixels from a main star */
+CONS.forEach(con => {
+  con.label = 0;
+  con.mates = Array.from({length: Math.round(rand(22,38))}, () => ({
+    i: Math.floor(Math.random()*con.pts.length),
+    dx: gauss()*62, dy: gauss()*62,
+    r: rand(.35,1), a: rand(.14,.36), phase: rand(0,6.3)
+  }));
+});
+
+function drawConstellations(t, k) {
   CONS.forEach(con => {
     const off = window.scrollY * con.par;
+    const X = p => p.x*W, Y = p => p.y*starH*4 - off;
+    const p0 = con.pts[0], lx = X(p0)+9, ly = Y(p0)-14;
+    ctx.font = '10px JetBrains Mono,monospace';
+    const text = con.name.toUpperCase();
+    const tw = ctx.measureText(text).width;
+    const tx = Math.min(lx, W-tw-8);                        // never clipped at the edge
+    const free = ly > 82 && ly < H && !covered(tx, ly-10, tx+tw, ly+2);
+    con.label = still ? +free : con.label + ((free?1:0) - con.label) * Math.min(1, .08*k);
+
+    con.mates.forEach(m => {
+      const p = con.pts[m.i], x = X(p)+m.dx, y = Y(p)+m.dy;
+      if (y<-4 || y>H+4) return;
+      const a = m.a * (still ? 1 : .75+.25*Math.sin(t*1.1+m.phase));
+      ctx.beginPath(); ctx.arc(x,y,m.r,0,Math.PI*2); ctx.fillStyle=con.col+a+')'; ctx.fill();
+    });
     con.ed.forEach(([a,b]) => {
-      const sx=con.pts[a].x*W, sy=con.pts[a].y*H*4-off;
-      const ex=con.pts[b].x*W, ey=con.pts[b].y*H*4-off;
+      const sx=X(con.pts[a]), sy=Y(con.pts[a]), ex=X(con.pts[b]), ey=Y(con.pts[b]);
       if ((sy<-60&&ey<-60)||(sy>H+60&&ey>H+60)) return;
       ctx.beginPath(); ctx.moveTo(sx,sy); ctx.lineTo(ex,ey);
-      ctx.strokeStyle=con.col+'.12)'; ctx.lineWidth=.7; ctx.stroke();
+      const under = covered(Math.min(sx,ex), Math.min(sy,ey), Math.max(sx,ex), Math.max(sy,ey));
+      ctx.strokeStyle=con.col+(under?'.06)':'.09)'); ctx.lineWidth=.7; ctx.stroke();
     });
     con.pts.forEach((p,i)=>{
-      const px=p.x*W, py=p.y*H*4-off;
+      const px=X(p), py=Y(p);
       if (py<-8||py>H+8) return;
-      const twk=.55+.45*Math.sin(t*.001*(i+1)+i*1.3);
+      const twk = still ? .75 : .55+.45*Math.sin(t*(i+1)+i*1.3);
       const g=ctx.createRadialGradient(px,py,0,px,py,7);
       g.addColorStop(0,con.col+(twk*.46)+')'); g.addColorStop(1,con.col+'0)');
       ctx.beginPath(); ctx.arc(px,py,7,0,Math.PI*2); ctx.fillStyle=g; ctx.fill();
       ctx.beginPath(); ctx.arc(px,py,1.6,0,Math.PI*2); ctx.fillStyle=con.col+(twk*.88)+')'; ctx.fill();
     });
-    const p0=con.pts[0], lx=p0.x*W, ly=p0.y*H*4-off-14;
-    if (ly>0&&ly<H){ ctx.font='10px JetBrains Mono,monospace'; ctx.fillStyle=con.col+'.24)'; ctx.fillText(con.name.toUpperCase(),lx+9,ly); }
+    if (con.label > .02 && ly>0 && ly<H) { ctx.fillStyle=con.col+(.24*con.label)+')'; ctx.fillText(text,tx,ly); }
+  });
+}
+
+/* ── Shooting stars ── */
+let meteors = [], nextMeteor = rand(7,12);
+function spawnMeteor() {
+  const angle = rand(30,45)*Math.PI/180, dir = Math.random()<.5 ? 1 : -1;
+  meteors.push({
+    x: dir>0 ? rand(0,W*.65) : rand(W*.35,W), y: rand(H*.08,H/3),
+    vx: Math.cos(angle)*dir, vy: Math.sin(angle),
+    age: 0, life: rand(.6,.9), travel: rand(240,420)*Math.min(1,.5+W/1400),
+    len: rand(120,220),
+    rgb: Math.random()<.18 ? '251,113,133' : '179,212,255'
+  });
+}
+function drawMeteors(dt) {
+  nextMeteor -= dt;
+  if (nextMeteor <= 0) { if (meteors.length < 2) spawnMeteor(); nextMeteor = rand(7,12); }
+  meteors = meteors.filter(m => (m.age += dt) < m.life);
+  meteors.forEach(m => {
+    const p = m.age/m.life, go = m.travel*p, alpha = Math.sin(Math.PI*p);
+    const hx = m.x+m.vx*go, hy = m.y+m.vy*go;
+    const len = m.len*Math.min(1, p*3);
+    const tx = hx-m.vx*len, ty = hy-m.vy*len;
+    const g = ctx.createLinearGradient(tx,ty,hx,hy);
+    g.addColorStop(0,`rgba(${m.rgb},0)`); g.addColorStop(1,`rgba(${m.rgb},${alpha*.85})`);
+    ctx.beginPath(); ctx.moveTo(tx,ty);
+    ctx.lineTo(hx - m.vy*1.2, hy + m.vx*1.2);
+    ctx.lineTo(hx + m.vy*1.2, hy - m.vx*1.2);
+    ctx.closePath(); ctx.fillStyle = g; ctx.fill();
+    ctx.beginPath(); ctx.arc(hx,hy,1.5,0,Math.PI*2);
+    ctx.fillStyle = `rgba(240,244,255,${alpha})`; ctx.fill();
   });
 }
 
@@ -776,11 +1010,78 @@ function drawFloatTokens(t) {
   });
 }
 
-function resize(){ W=canvas.width=window.innerWidth; H=canvas.height=window.innerHeight; initStars(); initFloatTokens(); }
-function render(t){ ctx.clearRect(0,0,W,H); drawFloatTokens(t); drawStars(t); drawConstellations(t); requestAnimationFrame(render); }
+/* ── One sky, one loop: aurora, tokens, stars, constellations, meteors ── */
+let raf = 0, last = null, clock = 0, sinceAurora = 1;
+
+function paint(dt) {
+  const k = dt*60;
+  ctx.clearRect(0,0,W,H);
+  drawAurora();
+  drawFloatTokens(clock*1000);
+  if (!still) twinkleStars(k);
+  drawStars(clock);
+  drawConstellations(clock, k);
+  if (!still) drawMeteors(dt);
+}
+function render(now) {
+  const dt = last===null ? 0 : Math.min(.05, (now-last)/1000);
+  last = now; clock += dt; sinceAurora += dt;
+  if (!still) {                        // follow the cursor: eased, no snapping
+    const k = Math.min(1, dt*8);
+    if (pointer.seen && !pointer.init) { pointer.x = pointer.tx; pointer.y = pointer.ty; pointer.init = true; }
+    pointer.x += (pointer.tx - pointer.x)*k; pointer.y += (pointer.ty - pointer.y)*k;
+    const moving = now - pointer.last < 150;
+    pointer.energy = moving ? Math.min(1, pointer.energy + dt*8) : Math.max(0, pointer.energy - dt*1.6);   // rests at 40% light
+    pointer.vis += ((pointer.seen && pointer.inside ? 1 : 0) - pointer.vis) * Math.min(1, dt*6);
+    if (moving && clock - trailAt >= .06) { trail.push({x:pointer.x, y:pointer.y, t:clock}); if (trail.length > 6) trail.shift(); trailAt = clock; }
+    for (let i = trail.length-1; i >= 0; i--) {
+      const p = trail[i];
+      if (clock - p.t > .7) trail.splice(i,1);
+      else if (!moving) { const c = Math.min(1, dt*10); p.x += (pointer.x-p.x)*c; p.y += (pointer.y-p.y)*c; }   // collapses into the glow
+    }
+  }
+  if (sinceAurora >= 1/40) { paintAurora(clock); sinceAurora = 0; }   // aurora at 30 fps
+  paint(dt);
+  raf = requestAnimationFrame(render);
+}
+function stop()  { cancelAnimationFrame(raf); raf = 0; }
+function start() {
+  stop(); last = null;
+  if (still) { meteors = []; trail.length = 0; pointer.x = .5; pointer.y = .5; paintAurora(0); paint(0); }
+  else if (!document.hidden) { paintAurora(clock); raf = requestAnimationFrame(render); }
+}
+function resize() {
+  const w = canvas.clientWidth, h = canvas.clientHeight;
+  const widthChanged = w !== W;       // phone address bars change height only
+  W = w; H = h; DPR = Math.min(window.devicePixelRatio || 1, 2);
+  canvas.width = Math.round(W*DPR); canvas.height = Math.round(H*DPR);
+  ctx.setTransform(DPR,0,0,DPR,0,0);
+  AUH = Math.ceil(H*.64/AU_SCALE); au.width = Math.ceil(W/AU_SCALE); au.height = AUH + Math.ceil(H/AU_SCALE);
+  if (widthChanged) { initStars(); initFloatTokens(); }
+  measure();
+  start();
+}
 resize();
-requestAnimationFrame(render);
 window.addEventListener('resize', resize);
+window.addEventListener('load', () => { measure(); if (still) paint(0); });
+document.fonts && document.fonts.ready.then(() => { measure(); if (still) paint(0); });
+new ResizeObserver(() => { measure(); if (still) paint(0); }).observe(document.body);
+document.addEventListener('visibilitychange', () => document.hidden ? stop() : start());
+motionQuery.addEventListener('change', e => { still = e.matches; if (!still) attachPointer(); start(); });
+attachPointer();
+/* reduced motion: nothing animates, but scrolling still needs a redraw */
+window.addEventListener('scroll', () => { if (still) paint(0); }, { passive:true });
+
+/* Mobile menu */
+(function () {
+  const nav = document.querySelector('nav'), btn = nav.querySelector('.nav-toggle');
+  const set = open => { nav.classList.toggle('open', open); btn.setAttribute('aria-expanded', open);
+    btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu'); };
+  btn.addEventListener('click', () => set(!nav.classList.contains('open')));
+  nav.querySelectorAll('.nav-links a').forEach(a => a.addEventListener('click', () => set(false)));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && nav.classList.contains('open')) { set(false); btn.focus(); } });
+  matchMedia('(min-width:821px)').addEventListener('change', e => { if (e.matches) set(false); });
+})();
 
 /* Reveal animations */
 const io = new IntersectionObserver(entries=>{
